@@ -3,3 +3,7 @@
 source "https://rubygems.org"
 
 gemspec
+
+# Resolve the base gem from this repo. Its version may not be published yet, and
+# Dependabot evaluates gemspecs with a placeholder version that never is.
+gem "rubocop-mmenanno", path: "../.."
